@@ -1,0 +1,12 @@
+{
+  "device_id": "WH-98234",
+  "user_id": "U-10492",
+  "event_timestamp": "2026-07-01T08:14:22Z",
+  "heart_rate": 900,
+  "blood_oxygen": 85,
+  "sleep_score": 72,
+  "stress_level": "low",
+  "firmware_version": "3.9.0",
+  "battery_level": 0.64,
+  "skin_temp_c": 36.4
+}
